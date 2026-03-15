@@ -29,23 +29,25 @@ A web application showcasing authors, their stories, and travel destinations wor
 
 ## 📂 هيكل المشروع / Project Structure
 
+```
 src/
-├── data/
-│ ├── authors.js # بيانات المؤلفين / Authors data
-│ ├── destinations.js # بيانات الوجهات / Destinations data
-│ └── stories.js # بيانات القصص / Stories data
-├── pages/
-│ ├── Home.jsx
-│ ├── Destinations.jsx
-│ ├── DestinationDetail.jsx
-│ ├── Story.jsx
-│ └── AuthorStories.jsx
-├── router/
-│ └── AppRouter.jsx
-├── App.jsx
-└── App.css
-
+ ├── data/                  
+ │    ├── authors.js         # بيانات المؤلفين / Authors data
+ │    ├── destinations.js    # بيانات الوجهات / Destinations data
+ │    └── stories.js         # بيانات القصص / Stories data
+ ├── pages/
+ │    ├── Home.jsx
+ │    ├── Destinations.jsx
+ │    ├── DestinationDetail.jsx
+ │    ├── Story.jsx
+ │    └── AuthorStories.jsx
+ ├── router/
+ │    └── AppRouter.jsx
+ ├── App.jsx
+ └── App.css
+```
 ---
+
 
 ## ▶️ طريقة التشغيل / How to Run
 
